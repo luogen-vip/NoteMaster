@@ -1,0 +1,24 @@
+[
+  {
+    "name": "音准大脑",
+    "id": "note-master",
+    "description": "Offline music theory and ear-training app: lessons, pitch-name drills, melody repetition, an interactive keyboard, simple scores and a chord/melody songwriter board.",
+    "icon": "https://raw.githubusercontent.com/luogen-vip/NoteMaster/main/assets/icons/icon-512.png",
+    "repoUrl": "https://github.com/luogen-vip/NoteMaster",
+    "githubRepo": "luogen-vip/NoteMaster",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "codebergRepo": "",
+    "releaseKeyword": "app-debug",
+    "packageName": "com.notemaster.app",
+    "category": "Education",
+    "author": "luogen-vip",
+    "downloadUrl": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/luogen-vip/NoteMaster/main/assets/screenshots/1-home.webp",
+      "https://raw.githubusercontent.com/luogen-vip/NoteMaster/main/assets/screenshots/2-ear-training.webp",
+      "https://raw.githubusercontent.com/luogen-vip/NoteMaster/main/assets/screenshots/3-piano.webp"
+    ],
+    "platform": "Android"
+  }
+]
