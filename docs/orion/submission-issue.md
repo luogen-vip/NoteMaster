@@ -19,7 +19,7 @@
     "gitlabRepo": "",
     "gitlabDomain": "",
     "codebergRepo": "",
-    "releaseKeyword": "app-debug",
+    "releaseKeyword": "apk",
     "packageName": "com.notemaster.app",
     "category": "Education",
     "author": "luogen-vip",
